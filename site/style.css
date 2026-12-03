@@ -41,3 +41,5 @@ nav a{margin-right:1.2em}
 .pair img{display:block;width:100%;border-radius:16px;border:1px solid var(--line)}
 code{font:.92em ui-monospace,Menlo,monospace}
 @media (max-width:760px){.pair{grid-template-columns:1fr}}
+.grid{grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
