@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion="2720" version="1.7">
+  <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
+    <BuildActionEntries><BuildActionEntry buildForRunning="YES" buildForArchiving="YES"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="DC9249D13A6CE42CE5BAA0E1" BuildableName="Space Markdown.app" BlueprintName="SpaceMarkdown" ReferencedContainer="container:SpaceMarkdown.xcodeproj"/></BuildActionEntry></BuildActionEntries>
+  </BuildAction>
+  <LaunchAction buildConfiguration="Debug"><BuildableProductRunnable><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="DC9249D13A6CE42CE5BAA0E1" BuildableName="Space Markdown.app" BlueprintName="SpaceMarkdown" ReferencedContainer="container:SpaceMarkdown.xcodeproj"/></BuildableProductRunnable></LaunchAction>
+  <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES"/>
+</Scheme>

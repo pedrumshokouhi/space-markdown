@@ -1,0 +1,35 @@
+<!doctype html>
+<html data-font="sans" data-width="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Preview</title>
+<link rel="stylesheet" href="vendor/katex.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<nav id="outline" aria-label="Outline"></nav>
+<main>
+  <article id="doc"></article>
+  <pre id="source"></pre>
+</main>
+<div id="tools">
+  <button type="button" data-toggle="showOutline" title="Outline" aria-label="Outline">
+    <svg viewBox="0 0 16 16"><path d="M2 4h12M4.5 8H14M7 12h7"/></svg>
+  </button>
+  <button type="button" data-toggle="showSource" title="Source" aria-label="Source">
+    <svg viewBox="0 0 16 16"><path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5"/></svg>
+  </button>
+  <button type="button" data-size="-1" title="Smaller text" aria-label="Smaller text"><span class="small-a">A</span></button>
+  <button type="button" data-size="1" title="Larger text" aria-label="Larger text"><span class="big-a">A</span></button>
+</div>
+<script src="vendor/markdown-it.min.js"></script>
+<script src="vendor/markdown-it-footnote.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="vendor/katex.min.js"></script>
+<script src="vendor/purify.min.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
